@@ -1,0 +1,145 @@
+
+/* ==========================================================
+   BUILDING A LIFE ON PLANET EARTH
+   animations.css
+========================================================== */
+
+/* ---------- Keyframes ---------- */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+@keyframes pulse{
+    0%{
+        box-shadow:0 0 0 rgba(212,169,90,.25);
+    }
+    50%{
+        box-shadow:0 0 25px rgba(212,169,90,.25);
+    }
+    100%{
+        box-shadow:0 0 0 rgba(212,169,90,.25);
+    }
+}
+
+@keyframes slideRight{
+    from{
+        opacity:0;
+        transform:translateX(-40px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+/* ---------- Initial Animations ---------- */
+
+.cover-content{
+    animation:fadeIn 1s ease forwards;
+}
+
+.chapter-text{
+    animation:slideRight .9s ease both;
+}
+
+.chapter-image{
+    animation:slideLeft 1s ease both;
+}
+
+.note{
+    animation:float 5s ease-in-out infinite;
+}
+
+.note-two{
+    animation-delay:1.5s;
+}
+
+/* ---------- Hover Effects ---------- */
+
+.chapter-image img{
+    transition:
+        transform .5s ease,
+        box-shadow .5s ease;
+}
+
+.chapter-image img:hover{
+    transform:scale(1.03) rotate(-1deg);
+    animation:pulse 2s infinite;
+}
+
+.sidebar nav a{
+    transition:
+        color .3s ease,
+        transform .3s ease;
+}
+
+.sidebar nav a:hover{
+    transform:translateX(8px);
+}
+
+.sidebar-footer a{
+    transition:
+        color .3s ease,
+        transform .3s ease;
+}
+
+.sidebar-footer a:hover{
+    transform:translateX(5px);
+}
+
+.start-reading{
+    transition:
+        transform .3s ease,
+        background .3s ease,
+        color .3s ease;
+}
+
+.start-reading:hover{
+    transform:translateY(-4px);
+}
+
+/* ---------- Future Scroll Reveal ---------- */
+
+.reveal{
+    opacity:0;
+    transform:translateY(50px);
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}

@@ -1,0 +1,111 @@
+/* ==========================================================
+   BUILDING A LIFE ON PLANET EARTH
+   Design System
+   ========================================================== */
+
+:root {
+
+    /* ======================================================
+       COLORS
+    ====================================================== */
+
+    --bg-primary: #0B0B0B;
+    --bg-secondary: #111111;
+    --bg-card: #181818;
+
+    --text-primary: #F8F8F8;
+    --text-secondary: #B3B3B3;
+    --text-muted: #7C7C7C;
+
+    --accent: #D4A95A;
+    --accent-light: #EBCB8B;
+
+    --border: #2A2A2A;
+
+    --success: #63C174;
+    --warning: #F0B35A;
+    --danger: #E57373;
+
+    /* ======================================================
+       TYPOGRAPHY
+    ====================================================== */
+
+    --font-heading: "Playfair Display", serif;
+    --font-body: "Inter", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+
+    /* Font Sizes */
+
+    --fs-display: clamp(4rem, 8vw, 7rem);
+
+    --fs-h1: clamp(3rem, 6vw, 5rem);
+
+    --fs-h2: clamp(2rem, 4vw, 3rem);
+
+    --fs-h3: 1.6rem;
+
+    --fs-lg: 1.2rem;
+
+    --fs-md: 1rem;
+
+    --fs-sm: .9rem;
+
+    --fs-xs: .8rem;
+
+    /* ======================================================
+       FONT WEIGHT
+    ====================================================== */
+
+    --fw-light: 300;
+    --fw-normal: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+    /* ======================================================
+       SPACING
+    ====================================================== */
+
+    --space-xs: .5rem;
+    --space-sm: 1rem;
+    --space-md: 2rem;
+    --space-lg: 4rem;
+    --space-xl: 6rem;
+    --space-2xl: 8rem;
+
+    /* ======================================================
+       BORDER RADIUS
+    ====================================================== */
+
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-xl: 40px;
+
+    /* ======================================================
+       SHADOWS
+    ====================================================== */
+
+    --shadow-soft: 0 10px 30px rgba(0,0,0,.25);
+
+    --shadow-large: 0 20px 60px rgba(0,0,0,.4);
+
+    /* ======================================================
+       LAYOUT
+    ====================================================== */
+
+    --sidebar-width: 320px;
+
+    --container-width: 1400px;
+
+    /* ======================================================
+       ANIMATION
+    ====================================================== */
+
+    --transition-fast: .2s ease;
+
+    --transition: .35s ease;
+
+    --transition-slow: .6s ease;
+
+}

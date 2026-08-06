@@ -1,0 +1,164 @@
+
+/* ==========================================================
+   BUILDING A LIFE ON PLANET EARTH
+   responsive.css
+========================================================== */
+
+/* ---------- Large Laptop ---------- */
+
+@media (max-width: 1200px){
+
+    :root{
+        --sidebar-width:280px;
+    }
+
+    .cover h1{
+        font-size:clamp(3.5rem,7vw,5.5rem);
+    }
+
+    .chapter-content{
+        gap:3rem;
+    }
+
+    .chapter-image img{
+        max-width:360px;
+    }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 992px){
+
+    .sidebar{
+        width:100%;
+        height:80px;
+        flex-direction:row;
+        align-items:center;
+        justify-content:space-between;
+        padding:0 2rem;
+        z-index:1000;
+    }
+
+    .sidebar nav ul{
+        flex-direction:row;
+        gap:1rem;
+        flex-wrap:wrap;
+    }
+
+    .sidebar nav span{
+        display:none;
+    }
+
+    .sidebar-footer{
+        flex-direction:row;
+        gap:1rem;
+    }
+
+    main{
+        margin-left:0;
+        margin-top:80px;
+    }
+
+    section{
+        padding:5rem 8%;
+    }
+
+    .chapter-content{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .chapter-text p{
+        margin-inline:auto;
+    }
+
+    .chapter-image{
+        margin-top:2rem;
+    }
+
+    .note-one{
+        left:0;
+        top:5%;
+    }
+
+    .note-two{
+        right:0;
+        bottom:5%;
+    }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:768px){
+
+    .sidebar{
+        position:relative;
+        height:auto;
+        padding:1.5rem;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:1.5rem;
+    }
+
+    .sidebar nav ul{
+        flex-direction:column;
+        gap:.8rem;
+    }
+
+    .sidebar-footer{
+        flex-direction:row;
+        flex-wrap:wrap;
+    }
+
+    main{
+        margin-top:0;
+    }
+
+    .cover{
+        text-align:left;
+        justify-content:flex-start;
+    }
+
+    .cover h1{
+        font-size:clamp(2.8rem,12vw,4rem);
+    }
+
+    .chapter-text h2{
+        font-size:clamp(2.2rem,9vw,3rem);
+    }
+
+    .chapter-image img{
+        width:100%;
+        max-width:320px;
+    }
+
+    .note{
+        position:static;
+        margin-top:1rem;
+        width:100%;
+    }
+}
+
+/* ---------- Small Phones ---------- */
+
+@media (max-width:480px){
+
+    section{
+        padding:4rem 1.5rem;
+    }
+
+    .sidebar{
+        padding:1rem;
+    }
+
+    .start-reading{
+        width:100%;
+        justify-content:center;
+    }
+
+    .cover-label,
+    .chapter-label{
+        letter-spacing:2px;
+        font-size:.75rem;
+    }
+}
